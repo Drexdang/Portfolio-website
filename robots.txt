@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drexdang.github.io/Portfolio-website/sitemap.xml
