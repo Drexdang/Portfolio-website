@@ -1,7 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://drexdang.github.io/Portfolio-website/</loc>
     <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://drexdang.github.io/Portfolio-website/assets/images/slider/me3.jpg</image:loc>
+      <image:title>Dang Pam Samuel professional portrait</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://drexdang.github.io/Portfolio-website/assets/images/app/9jakonnect.jpeg</image:loc>
+      <image:title>Naija Connect mobile application preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://drexdang.github.io/Portfolio-website/assets/images/app/FluxPay.jpeg</image:loc>
+      <image:title>FluxPay digital finance application preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://drexdang.github.io/Portfolio-website/assets/images/app/pocketacct.jpeg</image:loc>
+      <image:title>Pocket Accountant mobile application preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://drexdang.github.io/Portfolio-website/assets/images/app/Calculator.jpeg</image:loc>
+      <image:title>Calculator mobile application preview</image:title>
+    </image:image>
   </url>
 </urlset>
